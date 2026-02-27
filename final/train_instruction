@@ -1,0 +1,7 @@
+python train_mlp.py --train_csv train.csv --epochs 180 --batch_size 32 --lr 1e-2
+
+python train_mlp.py --train_csv train.csv --epochs 180 --batch_size 32 --lr 1e-3 --stage2
+
+python train.py --train_csv train.csv --epochs 180 --batch_size 32 --lr 1e-2
+
+python train.py --train_csv train.csv --epochs 180 --batch_size 32 --lr 1e-3 --stage2
